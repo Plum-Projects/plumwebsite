@@ -187,7 +187,7 @@ export default function StorePage() {
 
       {/* ── Category filter bar ── */}
       {!loading && !error && usedCategories.length > 0 && (
-        <div className="flex flex-wrap gap-3 mb-10">
+        <div className="category-filter flex flex-wrap gap-3 mb-10">
           {/* All */}
           <button
             onClick={() => setActiveCatId('all')}

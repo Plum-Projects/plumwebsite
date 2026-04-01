@@ -29,7 +29,7 @@ export default async function HomePage() {
       {/* ════════════════════════════════════════════
           HERO SECTION
           ════════════════════════════════════════════ */}
-      <section className="relative flex flex-col items-center text-center max-w-5xl mx-auto space-y-7 mb-20 px-4">
+      <section className="relative flex flex-col items-center text-center max-w-5xl mx-auto space-y-5 sm:space-y-7 mb-14 sm:mb-20 px-4">
 
 
 
@@ -40,12 +40,12 @@ export default async function HomePage() {
         </div>
 
         {/* Main headline */}
-        <h1 className="font-pixel text-5xl md:text-7xl text-white leading-tight tracking-wide hero-title-shimmer">
+        <h1 className="font-pixel text-4xl sm:text-5xl md:text-7xl text-white leading-tight tracking-wide hero-title-shimmer">
           {t('title')}
         </h1>
 
         {/* Sub-headline */}
-        <p className="text-lg md:text-xl text-zinc-400 max-w-2xl font-light tracking-wide leading-relaxed"
+        <p className="text-base sm:text-lg md:text-xl text-zinc-400 max-w-2xl font-light tracking-wide leading-relaxed"
           style={{ fontFamily: "'Exo 2', sans-serif" }}>
           {t('subtitle')}&nbsp;
           <span className="text-[#a78bfa]">{t('hero_accent')}</span>{' '}
@@ -53,17 +53,17 @@ export default async function HomePage() {
         </p>
 
         {/* CTA Buttons */}
-        <div className="flex items-center gap-5 mt-2">
+        <div className="cta-group flex flex-col sm:flex-row items-center gap-4 sm:gap-5 mt-2 w-full sm:w-auto">
           <Link
             href="/store"
-            className="group btn-primary rounded-xl overflow-hidden flex items-center gap-2 px-8 py-3.5"
+            className="group btn-primary rounded-xl overflow-hidden flex items-center justify-center gap-2 px-8 py-3.5 w-full sm:w-auto"
           >
             {t('explore_store')}
             <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
             </svg>
           </Link>
-          <Link href="/faq" className="flex items-center gap-2 text-sm font-medium text-zinc-400 hover:text-[#a78bfa] transition-colors"
+          <Link href="/faq" className="flex items-center justify-center gap-2 text-sm font-medium text-zinc-400 hover:text-[#a78bfa] transition-colors w-full sm:w-auto"
             style={{ fontFamily: "'Exo 2', sans-serif" }}>
             <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -73,7 +73,7 @@ export default async function HomePage() {
         </div>
 
         {/* Trust stat counters */}
-        <div className="flex flex-wrap justify-center gap-4 pt-4 w-full">
+        <div className="grid grid-cols-2 sm:flex sm:flex-wrap justify-center gap-3 sm:gap-4 pt-4 w-full">
           <div className="stat-card">
             <span className="stat-value">500+</span>
             <span className="stat-label">{t('stat_servers')}</span>
@@ -121,13 +121,13 @@ export default async function HomePage() {
 
         {all.length === 0 ? (
           // Skeleton loading state
-          <div className="grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-4 h-auto md:h-[520px]">
+          <div className="bento-grid grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-4 h-auto md:h-[520px]">
             <div className="glass-panel md:col-span-2 md:row-span-2 rounded-3xl animate-pulse bg-white/5" />
             <div className="glass-panel rounded-3xl animate-pulse bg-white/5" />
             <div className="glass-panel rounded-3xl animate-pulse bg-white/5" />
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-4 h-auto md:h-[520px]">
+          <div className="bento-grid grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-4 h-auto md:h-[520px]">
 
             {/* ── #1 Best Seller — Large featured card ── */}
             {first && (

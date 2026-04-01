@@ -562,3 +562,104 @@ body {
 .anim-delay-3 { animation-delay: 0.3s; }
 .anim-delay-4 { animation-delay: 0.4s; }
 .anim-delay-5 { animation-delay: 0.5s; }
+
+/* ============================================================
+   RESPONSIVE — Mobile / Tablet
+   ============================================================ */
+
+/* Stat cards: 2-column grid on mobile */
+@media (max-width: 640px) {
+  .stat-card {
+    padding: 0.9rem 1rem;
+  }
+
+  .stat-value {
+    font-size: 1.6rem;
+  }
+
+  /* Hero section padding fix */
+  .hero-section-inner {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  /* CTA buttons stack vertically */
+  .cta-group {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .cta-group > * {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Bento grid: single column on mobile */
+  .bento-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    height: auto !important;
+    gap: 1rem;
+  }
+
+  /* Featured card height on mobile */
+  .bento-grid > *:first-child {
+    min-height: 280px;
+  }
+
+  /* Store category filter: horizontal scroll */
+  .category-filter {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+
+  .category-filter::-webkit-scrollbar {
+    display: none;
+  }
+
+  .category-filter > button {
+    flex-shrink: 0;
+  }
+
+  /* Footer: center-stack everything */
+  .footer-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  /* btn-primary full width in mobile drawer */
+  .btn-primary.w-full {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Tablet (641px – 767px): 2-column store grid */
+@media (min-width: 641px) and (max-width: 767px) {
+  .stat-card {
+    padding: 1rem 1.2rem;
+  }
+}
+
+/* Touch-friendly tap targets */
+@media (hover: none) and (pointer: coarse) {
+  .nav-link-btn {
+    padding: 0.55rem 1.1rem;
+  }
+
+  .view-details-btn {
+    padding: 0.55rem 1.1rem;
+  }
+
+  .glass-panel-hover:hover {
+    transform: none;
+  }
+}
